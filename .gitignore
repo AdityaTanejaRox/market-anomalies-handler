@@ -1,0 +1,28 @@
+# build output
+build/
+cmake-build-*/
+
+# cmake
+CMakeCache.txt
+CMakeFiles/
+Makefile
+cmake_install.cmake
+compile_commands.json
+
+# binaries
+*.o
+*.out
+*.a
+*.so
+
+# editor
+.vscode/
+.idea/
+.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# logs
+*.log
